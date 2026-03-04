@@ -1,0 +1,58 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+body{
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header{
+    padding: 10px;
+    margin: 10px;
+}
+nav{
+    display:inline;
+}
+
+
+ul{
+    list-style: none;
+    display: inline-flex;
+}
+
+ul li a{
+   margin: 10px;
+   text-decoration: none;
+   color: brown;
+}
+
+
+
+ul li  a:hover{
+    text-decoration: none;
+    color: black;
+}
+
+img-container{
+  width: 100%;
+  height: 300px;  
+  overflow: hidden;
+}
+
+img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover; 
+  object-position: center; 
+
+}
+/* //featured section */
+.featured{
+    margin-top: 30px;
+}
+.add-to-cart{
+    background-color: aliceblue;
+}
+footer{
+    text-align: center;
+}

@@ -1,0 +1,36 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+ul{
+    list-style: none;
+    display: inline-flex;
+    align-items: end;
+   
+}
+nav{
+    align-self: flex-end;
+}
+ul li a{
+   margin: 10px;
+}
+
+
+
+a{
+    text-decoration: none;
+}
+.image-container {
+  width: 100%;      
+  height: 300px;    
+  overflow: hidden; 
+}
+
+/* .image-container  */
+img {
+  width: 100%;
+  height: 70%;
+  object-fit: cover; 
+  object-position: center; 
+}

@@ -1,0 +1,17 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+ul{
+    list-style: none;
+    display: inline-flex;
+}
+
+
+
+a{
+    text-decoration: none;
+
+
+}

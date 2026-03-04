@@ -1,0 +1,9 @@
+Fonts used in this design:
+
+Font: Abril Fatface
+Author: TypeTogether
+Url: https://fonts.google.com/specimen/Abril+Fatface
+
+Font: Arvo
+Author: Anton Koovit
+Url: https://fonts.google.com/specimen/Arvo

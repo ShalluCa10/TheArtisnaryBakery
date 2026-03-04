@@ -1,0 +1,32 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+nav{
+    display:inline;
+}
+
+
+ul{
+    list-style: none;
+    display: inline-flex;
+}
+
+ul li a{
+   margin: 10px;
+}
+
+
+
+a{
+    text-decoration: none;
+    color: brown;
+}
+
+
+
+img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover; 
+  object-position: center; 
+}
